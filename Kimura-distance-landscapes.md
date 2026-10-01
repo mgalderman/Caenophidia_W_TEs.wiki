@@ -1509,7 +1509,7 @@ Deinagkistrodon acutus chromosome W fasta is now called:
 'd_acutus_chrZ.fasta'
 
 
-## Moving onto RepeatMasker analysis on just the W chromosome for d_acutus
+Moving onto RepeatMasker analysis on just the W chromosome for d_acutus
 
 ```
 cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker/
