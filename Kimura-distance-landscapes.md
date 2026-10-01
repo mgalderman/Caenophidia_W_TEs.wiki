@@ -1,4 +1,4 @@
-# Kimura landscape plot generation
+#Kimura landscape plot generation
 
 Using repeatmasker landscape output files to create kimura landscape distributions in R
 
@@ -43,6 +43,7 @@ Species and chromosomes that have to be split:
 - Crotalus adamanteus chr W
 - Crotalus adamanteus chr Z
 - Crotalus horridus chr Z
+
 
 Workflow 
 Testing on t_elegans Z chromosome
@@ -299,7 +300,7 @@ Scaffolded Vipera berus chromosome Z fasta is now called:
 'v_berus.scaffolded_chrW.fasta'
 
 
-## Moving onto RepeatMasker analysis on just the W chromosome for v_berus
+Moving onto RepeatMasker analysis on just the W chromosome for v_berus
 
 ```
 cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker/v_berus_chrW
@@ -311,11 +312,11 @@ Make script for RepeatMasker shell script using nano and the code below.
 
 'mask_repeats.v_berus.chrW.sh'
 
-# make script executable  
+Make script executable  
 ```
 chmod +x mask_repeats.v_berus.chrW.sh
 ```
-# run the script
+Run the script
 ```
 conda activate pixy
 ./mask_repeats.v_berus.chrW.sh
@@ -386,7 +387,7 @@ Scaffolded Vipera berus chromosome Z fasta is now called:
 'v_berus.scaffolded_chrZ.fasta'
 
 
-## Moving onto RepeatMasker analysis on just the Z chromosome for v_berus
+Moving onto RepeatMasker analysis on just the Z chromosome for v_berus
 
 ```
 cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker/
@@ -475,7 +476,7 @@ Scaffolded Vipera ursinii chromosome Z fasta is now called:
 'v_ursinii.scaffolded_chrW.fasta'
 
 
-## Moving onto RepeatMasker analysis on just the W chromosome for v_ursinii
+Moving onto RepeatMasker analysis on just the W chromosome for v_ursinii
 
 ```
 cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker/
@@ -489,7 +490,7 @@ Make script executable
 ```
 chmod +x mask_repeats.v_ursinii.chrW.sh
 ```
-# run the script
+Run the script
 ```
 conda activate pixy
 ./mask_repeats.v_ursinii.chrW.sh
@@ -508,9 +509,9 @@ cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker
 mkdir v_ursinii_chrZ
 
 ```
-# Split apart Z chromosome  scaffold from the rest of the genome 
+Split apart Z chromosome  scaffold from the rest of the genome 
 
-# Make list with scaffold name 
+Make list with scaffold name 
 
 ```
 cd v_ursinii_chrZ 
@@ -564,7 +565,7 @@ Scaffolded Vipera ursinii chromosome Z fasta is now called:
 'v_ursinii.scaffolded_chrZ.fasta'
 
 
-## Moving onto RepeatMasker analysis on just the Z chromosome  for v_ursinii
+Moving onto RepeatMasker analysis on just the Z chromosome  for v_ursinii
 
 ```
 cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker/
@@ -574,12 +575,12 @@ Make script for RepeatMasker shell script using nano and the code below.
 
 'mask_repeats.v_ursinii.chrZ.sh'
 
-# make script executable  
+Make script executable  
 
 ```
 chmod +x mask_repeats.v_ursinii.chrZ.sh
 ```
-# run the script
+Run the script
 
 ```
 conda activate pixy
@@ -598,9 +599,9 @@ mkdir c_gasperettii_chrW
 
 ```
 
-# Split apart W chromosome scaffold from the rest of the genome 
+Split apart W chromosome scaffold from the rest of the genome 
 
-# Make list with scaffold name 
+Make list with scaffold name 
 
 ```
 cd c_gasperettii_chrW 
@@ -688,9 +689,9 @@ cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker
 
 mkdir c_gasperettii_chrZ
 ```
-# Split apart Z chromosome scaffold from the rest of the genome 
+Split apart Z chromosome scaffold from the rest of the genome 
 
-# Make list with scaffold name 
+Make list with scaffold name 
 
 ```
 cd c_gasperettii_chrZ 
@@ -871,8 +872,8 @@ cd /media/queen/extradrive2/caenophidia_W_refugium/analysis/repeatmasker
 mkdir c_adamanteus_chrW
 ```
 
-# Split apart W chromosome scaffold from the rest of the genome 
-# Make list with scaffold name 
+Split apart W chromosome scaffold from the rest of the genome 
+Make list with scaffold name 
 
 ```
 cd c_adamanteus_chrW 
@@ -961,9 +962,9 @@ mkdir c_adamanteus_chrZ
 
 ```
 
-# Split apart Z chromosome scaffold from the rest of the genome 
+Split apart Z chromosome scaffold from the rest of the genome 
 
-# Make list with scaffold name 
+Make list with scaffold name 
 
 ```
 cd c_adamanteus_chrZ 
@@ -1126,12 +1127,12 @@ Make script for RepeatMasker shell script using nano and the code below.
 
 'mask_repeats.c_horridus.chrZ.sh'
 
-# make script executable  
+Make script executable  
 
 ```
 chmod +x mask_repeats.c_horridus.chrZ.sh
 ```
-# run the script
+Run the script
 
 ```
 conda activate pixy
