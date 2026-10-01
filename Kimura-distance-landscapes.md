@@ -1,4 +1,4 @@
-#Kimura landscape plot generation
+# Kimura landscape plot generation
 
 Using repeatmasker landscape output files to create kimura landscape distributions in R
 
@@ -43,7 +43,7 @@ Species and chromosomes that have to be split:
 - Crotalus adamanteus chr W
 - Crotalus adamanteus chr Z
 - Crotalus horridus chr Z
--------------------------------------------------------------------------------------------
+
 Workflow 
 Testing on t_elegans Z chromosome
 Navigate to RepeatMasker directory
