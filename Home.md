@@ -1,5 +1,5 @@
 # Caenophidia_W_refugium
-<img width="7275" height="6213" alt="Fig2_caenophidia_v9" src="https://github.com/user-attachments/assets/81fc3f37-5866-40fa-9c03-2f44c32939e3" />
+<img width="750" height="620" alt="Fig2_caenophidia_v9" src="https://github.com/user-attachments/assets/81fc3f37-5866-40fa-9c03-2f44c32939e3" />
 
 This repository contains details on the data processing and analysis steps used in each aspect of this study. Here, we assemble a dataset of nine caenophidian snake species from publically available, published genomes on NCBI, and measure repeat elements across the genome for each species. We also utilize RNAseq data for three species within this dataset to measure expression of transposable elements and make comparisons between the sexes, and between chromosome types. This workflow is a companion to the methods described in Alderman et al. 2026. XXX.
 
